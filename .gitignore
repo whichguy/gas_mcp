@@ -146,3 +146,8 @@ test/.test-project-id
 
 # User-specific config (auto-created on first run from DEFAULT_CONFIG)
 gas-config.json
+
+# Keys and OAuth token files (never commit)
+*.pem
+*.key
+token.json
